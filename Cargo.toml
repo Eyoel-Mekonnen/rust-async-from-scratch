@@ -1,0 +1,6 @@
+[package]
+name = "simple_rutime_future_wakers_executors"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
